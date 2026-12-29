@@ -1,1 +1,2 @@
 odoo-addon-intrastat_base @ git+https://github.com/OCA/intrastat-extrastat@refs/pull/366/head#subdirectory=intrastat_base
+odoo-addon-intrastat_product @ git+https://github.com/OCA/intrastat-extrastat@refs/pull/369/head#subdirectory=intrastat_product
